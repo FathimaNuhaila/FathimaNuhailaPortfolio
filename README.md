@@ -1,4 +1,4 @@
-# Fathima Nuhaila — GPA Updated Portfolio
+# Fathima Nuhaila — Portfolio
 
 ## Files
 - index.html — complete responsive portfolio (HTML5 + internal CSS)
